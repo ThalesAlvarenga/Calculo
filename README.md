@@ -3,8 +3,8 @@ este repositorio tem o intuito de transmitir o conhecimento de calculo dos livro
 
 para facilitar o estudo, descidi documentar tudo em um google colab
 
-##Calculo 1 stewart:
+## Calculo 1 stewart:
 https://colab.research.google.com/drive/1Qdq6bv3r3sjrtqI_u_SCPe8fQzffdhxn?usp=sharing
 
-##calculo 2 stewart:
+## calculo 2 stewart:
 em breve
